@@ -1,6 +1,19 @@
 {
  "items": [
   {
+   "date": "2026-11-24",
+   "categories": [
+    "カードリスト"
+   ],
+   "title_jp": "ブースターパック［Persona 30th Anniversary］掲載",
+   "image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/08/28153707/prs-1024x576.jpg",
+   "title_zh": "補充包［Persona 30th Anniversary］卡表刊載",
+   "url": "https://ws-tcg.com/cardlist/search/?expansion=572",
+   "source": "official",
+   "highlights_zh": [],
+   "detail_image_url": null
+  },
+  {
    "date": "2026-11-12",
    "categories": [
     "ルール"
@@ -890,19 +903,6 @@
    "image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/04/14230114/%E3%83%AB%E3%83%BC%E3%83%AB%E6%9B%B4%E6%96%B0-1024x576.png",
    "title_zh": "勘誤表更新",
    "url": "https://ws-tcg.com/rules/errata/",
-   "source": "official",
-   "highlights_zh": [],
-   "detail_image_url": null
-  },
-  {
-   "date": "2026-06-12",
-   "categories": [
-    "デッキレシピ"
-   ],
-   "title_jp": "GA文庫 おすすめデッキレシピ掲載",
-   "image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/04/24184825/%E3%83%87%E3%83%83%E3%82%AD%E3%83%AC%E3%82%B7%E3%83%94%E6%8E%B2%E8%BC%89-1024x576.png",
-   "title_zh": "GA文庫 推薦牌組配方刊載",
-   "url": "https://ws-tcg.com/deckrecipe/",
    "source": "official",
    "highlights_zh": [],
    "detail_image_url": null
