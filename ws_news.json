@@ -1,6 +1,19 @@
 {
  "items": [
   {
+   "date": "2026-11-25",
+   "categories": [
+    "ルール"
+   ],
+   "title_jp": "ヴァイスシュヴァルツ 総合ルールを更新",
+   "image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/04/14230114/%E3%83%AB%E3%83%BC%E3%83%AB%E6%9B%B4%E6%96%B0-1024x576.png",
+   "title_zh": null,
+   "url": "https://ws-tcg.com/rules/",
+   "source": "official",
+   "highlights_zh": [],
+   "detail_image_url": null
+  },
+  {
    "date": "2026-11-24",
    "categories": [
     "カードリスト"
@@ -890,19 +903,6 @@
    "image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/05/21180301/gbf_bp_1280%C3%97720_a-1024x576.jpg",
    "title_zh": "補充包［グランブルーファンタジー］卡表刊載",
    "url": "https://ws-tcg.com/cardlist/search/?expansion=556",
-   "source": "official",
-   "highlights_zh": [],
-   "detail_image_url": null
-  },
-  {
-   "date": "2026-06-15",
-   "categories": [
-    "ルール"
-   ],
-   "title_jp": "エラッタ更新",
-   "image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/04/14230114/%E3%83%AB%E3%83%BC%E3%83%AB%E6%9B%B4%E6%96%B0-1024x576.png",
-   "title_zh": "勘誤表更新",
-   "url": "https://ws-tcg.com/rules/errata/",
    "source": "official",
    "highlights_zh": [],
    "detail_image_url": null
