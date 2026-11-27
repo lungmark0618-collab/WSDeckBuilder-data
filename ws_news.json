@@ -3,6 +3,41 @@
   {
    "date": "2026-11-27",
    "categories": [
+    "商品情報"
+   ],
+   "title_jp": "ブースターパック 楽園追放 公開",
+   "image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/11/27170031/RETc-1024x576.jpg",
+   "title_zh": null,
+   "url": "https://ws-tcg.com/products/ret_wsbp/",
+   "source": "official",
+   "highlights_zh": [
+    "發售日：2027年3月26日(金)",
+    "單包、8張入、售價 440 日圓（含稅）",
+    "整盒、10包入、售價 4,400 日圓（含稅）",
+    "整箱、12盒入",
+    "卡片種類：一般100種+平行卡100種以上"
+   ],
+   "detail_image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/11/27170030/RETb.jpg"
+  },
+  {
+   "date": "2026-11-27",
+   "categories": [
+    "商品情報"
+   ],
+   "title_jp": "トライアルデッキ 楽園追放 心のレゾナンス 公開",
+   "image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/11/27170031/RETc-1024x576.jpg",
+   "title_zh": null,
+   "url": "https://ws-tcg.com/products/ret_wstd/",
+   "source": "official",
+   "highlights_zh": [
+    "發售日：2027年3月26日(金)",
+    "整盒、售價 6,600 日圓（含稅）"
+   ],
+   "detail_image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/11/27170030/RETb.jpg"
+  },
+  {
+   "date": "2026-11-27",
+   "categories": [
     "ルール"
    ],
    "title_jp": "エラッタ更新",
@@ -877,32 +912,6 @@
    "image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/04/24184825/%E3%83%87%E3%83%83%E3%82%AD%E3%83%AC%E3%82%B7%E3%83%94%E6%8E%B2%E8%BC%89-1024x576.png",
    "title_zh": "BCF2026 京都会場 得獎者牌組配方刊載",
    "url": "https://ws-tcg.com/deckrecipe/",
-   "source": "official",
-   "highlights_zh": [],
-   "detail_image_url": null
-  },
-  {
-   "date": "2026-06-24",
-   "categories": [
-    "ルール"
-   ],
-   "title_jp": "デッキ構築ルールを更新",
-   "image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/04/14230114/%E3%83%AB%E3%83%BC%E3%83%AB%E6%9B%B4%E6%96%B0-1024x576.png",
-   "title_zh": "牌組構築規則更新",
-   "url": "https://ws-tcg.com/rules/",
-   "source": "official",
-   "highlights_zh": [],
-   "detail_image_url": null
-  },
-  {
-   "date": "2026-06-23",
-   "categories": [
-    "カードリスト"
-   ],
-   "title_jp": "トライアルデッキ［グランブルーファンタジー］掲載",
-   "image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/05/21180039/gbf_td_1280%C3%97720_a-1024x576.jpg",
-   "title_zh": "試打組［グランブルーファンタジー］卡表刊載",
-   "url": "https://ws-tcg.com/cardlist/search/?expansion=557",
    "source": "official",
    "highlights_zh": [],
    "detail_image_url": null
