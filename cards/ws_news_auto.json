@@ -1,6 +1,19 @@
 {
- "generated_at": "2026-11-27T21:24:00.497295+00:00",
+ "generated_at": "2026-12-07T08:25:06.552539+00:00",
  "items": [
+  {
+   "date": "2026-12-07",
+   "categories": [
+    "お知らせ"
+   ],
+   "title_jp": "年末年始のユーザーサポート休業期間について",
+   "image_url": "https://ws-tcg.com/wordpress/wp-content/themes/ws-tcg_re/assets/img/common/noimg.jpg",
+   "title_zh": null,
+   "url": "https://ws-tcg.com/information/6027/",
+   "source": "official",
+   "highlights_zh": [],
+   "detail_image_url": null
+  },
   {
    "date": "2026-11-27",
    "categories": [
@@ -903,19 +916,6 @@
     "卡片種類：一般 100種＋平行卡 116種"
    ],
    "detail_image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/06/19155620/BP_anemoi_box_400-1.png"
-  },
-  {
-   "date": "2026-06-24",
-   "categories": [
-    "デッキレシピ"
-   ],
-   "title_jp": "BCF2026 京都会場 入賞者のデッキレシピを掲載",
-   "image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/04/24184825/%E3%83%87%E3%83%83%E3%82%AD%E3%83%AC%E3%82%B7%E3%83%94%E6%8E%B2%E8%BC%89-1024x576.png",
-   "title_zh": "BCF2026 京都会場 得獎者牌組配方刊載",
-   "url": "https://ws-tcg.com/deckrecipe/",
-   "source": "official",
-   "highlights_zh": [],
-   "detail_image_url": null
   }
  ]
 }
