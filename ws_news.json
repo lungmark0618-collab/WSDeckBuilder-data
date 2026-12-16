@@ -3,6 +3,54 @@
   {
    "date": "2026-12-16",
    "categories": [
+    "商品情報"
+   ],
+   "title_jp": "ブースターパック プリンセスコネクト！Re:Dive 公開",
+   "image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/12/15151543/01_WSHP%E7%99%BA%E5%A3%B2%E5%89%8D_%E4%BF%AE%E6%AD%A3-1024x576.png",
+   "title_zh": null,
+   "url": "https://ws-tcg.com/products/prd_bp3/",
+   "source": "official",
+   "highlights_zh": [
+    "發售日：2027年4月30日(金)",
+    "單包、8張入、售價 440 日圓（含稅）",
+    "整盒、10包入、售價 4,400 日圓（含稅）",
+    "整箱、12盒入",
+    "卡片種類：一般110種+平行卡110種以上（暫定）"
+   ],
+   "detail_image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/12/15180342/bp_prd3_box.png"
+  },
+  {
+   "date": "2026-12-16",
+   "categories": [
+    "商品情報"
+   ],
+   "title_jp": "トライアルデッキ プリンセスコネクト！Re:Dive 公開",
+   "image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/12/15151543/01_WSHP%E7%99%BA%E5%A3%B2%E5%89%8D_%E4%BF%AE%E6%AD%A3-1024x576.png",
+   "title_zh": null,
+   "url": "https://ws-tcg.com/products/prd_td2/",
+   "source": "official",
+   "highlights_zh": [
+    "發售日：2027年4月30日(金)",
+    "整盒、售價 6,600 日圓（含稅）"
+   ],
+   "detail_image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/12/15180719/td_pdr3_box.png"
+  },
+  {
+   "date": "2026-12-16",
+   "categories": [
+    "ルール"
+   ],
+   "title_jp": "デッキ構築ルールを更新",
+   "image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/04/14230114/%E3%83%AB%E3%83%BC%E3%83%AB%E6%9B%B4%E6%96%B0-1024x576.png",
+   "title_zh": "牌組構築規則更新",
+   "url": "https://ws-tcg.com/rules/",
+   "source": "official",
+   "highlights_zh": [],
+   "detail_image_url": null
+  },
+  {
+   "date": "2026-12-16",
+   "categories": [
     "ルール"
    ],
    "title_jp": "エラッタ更新",
@@ -864,45 +912,6 @@
     "卡片種類：一般100種+平行卡118種"
    ],
    "detail_image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/04/03165828/rz4_box_hp.png"
-  },
-  {
-   "date": "2026-07-03",
-   "categories": [
-    "お知らせ"
-   ],
-   "title_jp": "全国のGiGOとBanG Dream!STORE にて夢限大みゅーたいぷのPRカードをプレゼント！",
-   "image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/07/01152859/%E5%A4%A2%E9%99%90%E5%A4%A7%E3%81%BF%E3%82%85%E3%83%BC%E3%81%9F%E3%81%84%E3%81%B7_PR%E3%82%AB%E3%83%BC%E3%83%89%E5%91%8A%E7%9F%A52-1024x576.jpg",
-   "title_zh": null,
-   "url": "https://ws-tcg.com/information/4914/",
-   "source": "official",
-   "highlights_zh": [],
-   "detail_image_url": null
-  },
-  {
-   "date": "2026-06-30",
-   "categories": [
-    "お知らせ"
-   ],
-   "title_jp": "ヴァイスシュヴァルツpresents アイドルマスター シンデレラガールズ 15周年記念 POP UP SHOP in Annivroad 特設ページ公開！",
-   "image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/06/22142922/get.jpg",
-   "title_zh": "ヴァイスシュヴァルツpresents アイドルマスター シンデレラガールズ 15周年記念 POP UP SHOP in Annivroad 特設頁面公開",
-   "url": "https://bushiroad-creative.com/topics/101375/",
-   "source": "official",
-   "highlights_zh": [],
-   "detail_image_url": null
-  },
-  {
-   "date": "2026-06-30",
-   "categories": [
-    "カードリスト"
-   ],
-   "title_jp": "ブースターパック［ブラウンダスト2］掲載",
-   "image_url": "https://ws-tcg.com/wordpress/wp-content/uploads/2026/06/04192302/ws_bd2-1024x576.jpg",
-   "title_zh": "補充包［ブラウンダスト2］卡表刊載",
-   "url": "https://ws-tcg.com/cardlist/search/?expansion=558",
-   "source": "official",
-   "highlights_zh": [],
-   "detail_image_url": null
   }
  ]
 }
